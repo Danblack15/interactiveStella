@@ -10,7 +10,7 @@
 
 		<video 
 			ref="alphaVideo" 
-			:src="`/FFF_1_alfa.${iOS ? 'mp4' : 'webm'}`"
+			:src="`/FFF_1_alfa.${iOS() ? 'mp4' : 'webm'}`"
 			muted 
 			playsinline
 			@loadedmetadata="onLoadedData"
